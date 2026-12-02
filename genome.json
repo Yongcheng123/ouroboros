@@ -8,7 +8,7 @@
     "repo": "https://github.com/Yongcheng123/ouroboros",
     "site": "https://yongcheng123.github.io/ouroboros/"
   },
-  "generation": 87,
+  "generation": 88,
   "suiteFingerprint": "af6d6118",
   "champion": {
     "expr": [
@@ -1020,8 +1020,8 @@
         "kind": "base",
         "born": 0,
         "q": 0.000002,
-        "weight": 0.032144,
-        "attempts": 494880,
+        "weight": 0.032602,
+        "attempts": 497566,
         "hits": 6,
         "bestGain": 0
       },
@@ -1029,9 +1029,9 @@
         "id": "subtree",
         "kind": "base",
         "born": 0,
-        "q": 0.000119,
-        "weight": 0.157571,
-        "attempts": 603320,
+        "q": 0.000098,
+        "weight": 0.15748,
+        "attempts": 616510,
         "hits": 13,
         "bestGain": 0.522
       },
@@ -1040,8 +1040,8 @@
         "kind": "base",
         "born": 0,
         "q": 0.000002,
-        "weight": 0.032144,
-        "attempts": 825928,
+        "weight": 0.032602,
+        "attempts": 828613,
         "hits": 16,
         "bestGain": 0
       },
@@ -1050,8 +1050,8 @@
         "kind": "base",
         "born": 0,
         "q": 0.000002,
-        "weight": 0.032144,
-        "attempts": 491566,
+        "weight": 0.032602,
+        "attempts": 494364,
         "hits": 12,
         "bestGain": 0
       },
@@ -1059,9 +1059,9 @@
         "id": "jitter",
         "kind": "base",
         "born": 0,
-        "q": 0.000125,
-        "weight": 0.164003,
-        "attempts": 652279,
+        "q": 0.000103,
+        "weight": 0.163984,
+        "attempts": 665880,
         "hits": 17,
         "bestGain": 0
       },
@@ -1070,8 +1070,8 @@
         "kind": "base",
         "born": 0,
         "q": 0.000002,
-        "weight": 0.032144,
-        "attempts": 493204,
+        "weight": 0.032602,
+        "attempts": 495943,
         "hits": 16,
         "bestGain": 0.0622
       },
@@ -1079,9 +1079,9 @@
         "id": "addterm",
         "kind": "base",
         "born": 0,
-        "q": 0.000131,
-        "weight": 0.170436,
-        "attempts": 583953,
+        "q": 0.000107,
+        "weight": 0.169187,
+        "attempts": 598471,
         "hits": 27,
         "bestGain": 0
       },
@@ -1090,8 +1090,8 @@
         "kind": "base",
         "born": 0,
         "q": 0.000002,
-        "weight": 0.032144,
-        "attempts": 495823,
+        "weight": 0.032602,
+        "attempts": 498554,
         "hits": 8,
         "bestGain": 0
       },
@@ -1104,8 +1104,8 @@
         ],
         "born": 2,
         "q": 0.000002,
-        "weight": 0.032144,
-        "attempts": 813548,
+        "weight": 0.032602,
+        "attempts": 816370,
         "hits": 1,
         "bestGain": 0
       },
@@ -1117,9 +1117,9 @@
           "simplify"
         ],
         "born": 3,
-        "q": 0.000166,
-        "weight": 0.207956,
-        "attempts": 612481,
+        "q": 0.000136,
+        "weight": 0.206911,
+        "attempts": 630094,
         "hits": 1,
         "bestGain": 0
       },
@@ -1131,9 +1131,9 @@
           "grow"
         ],
         "born": 4,
-        "q": 0.000042,
-        "weight": 0.075025,
-        "attempts": 504692,
+        "q": 0.000034,
+        "weight": 0.074228,
+        "attempts": 511040,
         "hits": 1,
         "bestGain": 0
       },
@@ -1146,241 +1146,241 @@
         ],
         "born": 5,
         "q": 0.000002,
-        "weight": 0.032144,
-        "attempts": 469594,
+        "weight": 0.032602,
+        "attempts": 472305,
         "hits": 1,
         "bestGain": 0
       }
     ],
     "pairs": {
       "prune|jitter": {
-        "attempts": 19344,
+        "attempts": 19445,
         "hits": 0
       },
       "grow|subtree": {
-        "attempts": 33308,
+        "attempts": 33421,
         "hits": 0
       },
       "crossover|point": {
-        "attempts": 19272,
+        "attempts": 19383,
         "hits": 0
       },
       "subtree|crossover": {
-        "attempts": 23896,
+        "attempts": 24398,
         "hits": 1
       },
       "grow|simplify": {
-        "attempts": 32897,
+        "attempts": 33005,
         "hits": 0
       },
       "addterm|simplify": {
-        "attempts": 23163,
+        "attempts": 23735,
         "hits": 0
       },
       "grow|prune": {
-        "attempts": 32581,
+        "attempts": 32719,
         "hits": 0
       },
       "prune|point": {
-        "attempts": 19496,
+        "attempts": 19602,
         "hits": 0
       },
       "grow|point": {
-        "attempts": 32675,
+        "attempts": 32789,
         "hits": 0
       },
       "subtree|addterm": {
-        "attempts": 23927,
+        "attempts": 24452,
         "hits": 0
       },
       "crossover|jitter": {
-        "attempts": 19624,
+        "attempts": 19738,
         "hits": 0
       },
       "crossover|subtree": {
-        "attempts": 19791,
+        "attempts": 19897,
         "hits": 0
       },
       "jitter|addterm": {
-        "attempts": 25934,
+        "attempts": 26470,
         "hits": 0
       },
       "point|jitter": {
-        "attempts": 19686,
+        "attempts": 19803,
         "hits": 0
       },
       "prune|simplify": {
-        "attempts": 19393,
+        "attempts": 19507,
         "hits": 1
       },
       "addterm|grow": {
-        "attempts": 22765,
+        "attempts": 23320,
         "hits": 1
       },
       "prune|crossover": {
-        "attempts": 19517,
+        "attempts": 19630,
         "hits": 0
       },
       "addterm|prune": {
-        "attempts": 23367,
+        "attempts": 24000,
         "hits": 0
       },
       "point|prune": {
-        "attempts": 19311,
+        "attempts": 19410,
         "hits": 0
       },
       "prune|grow": {
-        "attempts": 19680,
+        "attempts": 19790,
         "hits": 0
       },
       "subtree|jitter": {
-        "attempts": 24122,
+        "attempts": 24668,
         "hits": 0
       },
       "crossover|addterm": {
-        "attempts": 19471,
+        "attempts": 19579,
         "hits": 1
       },
       "point|subtree": {
-        "attempts": 19488,
+        "attempts": 19572,
         "hits": 0
       },
       "addterm|crossover": {
-        "attempts": 22897,
+        "attempts": 23513,
         "hits": 0
       },
       "simplify|addterm": {
-        "attempts": 19543,
+        "attempts": 19648,
         "hits": 2
       },
       "subtree|prune": {
-        "attempts": 23964,
+        "attempts": 24550,
         "hits": 0
       },
       "jitter|point": {
-        "attempts": 26084,
+        "attempts": 26657,
         "hits": 1
       },
       "point|crossover": {
-        "attempts": 19548,
+        "attempts": 19654,
         "hits": 0
       },
       "simplify|crossover": {
-        "attempts": 19578,
+        "attempts": 19707,
         "hits": 1
       },
       "prune|addterm": {
-        "attempts": 19531,
+        "attempts": 19658,
         "hits": 0
       },
       "jitter|subtree": {
-        "attempts": 26146,
+        "attempts": 26688,
         "hits": 0
       },
       "addterm|point": {
-        "attempts": 23323,
+        "attempts": 23900,
         "hits": 1
       },
       "jitter|grow": {
-        "attempts": 25652,
+        "attempts": 26217,
         "hits": 0
       },
       "jitter|prune": {
-        "attempts": 26173,
+        "attempts": 26710,
         "hits": 0
       },
       "grow|jitter": {
-        "attempts": 32843,
+        "attempts": 32975,
         "hits": 0
       },
       "simplify|grow": {
-        "attempts": 19710,
+        "attempts": 19818,
         "hits": 0
       },
       "subtree|simplify": {
-        "attempts": 24156,
+        "attempts": 24645,
         "hits": 0
       },
       "addterm|subtree": {
-        "attempts": 23032,
+        "attempts": 23577,
         "hits": 1
       },
       "point|addterm": {
-        "attempts": 19678,
+        "attempts": 19783,
         "hits": 0
       },
       "crossover|grow": {
-        "attempts": 19296,
+        "attempts": 19397,
         "hits": 0
       },
       "point|simplify": {
-        "attempts": 19673,
+        "attempts": 19783,
         "hits": 0
       },
       "subtree|grow": {
-        "attempts": 23924,
+        "attempts": 24457,
         "hits": 0
       },
       "jitter|crossover": {
-        "attempts": 25882,
+        "attempts": 26412,
         "hits": 0
       },
       "simplify|prune": {
-        "attempts": 19540,
+        "attempts": 19646,
         "hits": 1
       },
       "prune|subtree": {
-        "attempts": 19236,
+        "attempts": 19379,
         "hits": 0
       },
       "crossover|simplify": {
-        "attempts": 19669,
+        "attempts": 19771,
         "hits": 1
       },
       "simplify|jitter": {
-        "attempts": 19600,
+        "attempts": 19713,
         "hits": 1
       },
       "addterm|jitter": {
-        "attempts": 22820,
+        "attempts": 23426,
         "hits": 0
       },
       "grow|addterm": {
-        "attempts": 32711,
+        "attempts": 32811,
         "hits": 1
       },
       "grow|crossover": {
-        "attempts": 32938,
+        "attempts": 33048,
         "hits": 0
       },
       "crossover|prune": {
-        "attempts": 19311,
+        "attempts": 19424,
         "hits": 0
       },
       "simplify|subtree": {
-        "attempts": 19481,
+        "attempts": 19592,
         "hits": 0
       },
       "subtree|point": {
-        "attempts": 24151,
+        "attempts": 24686,
         "hits": 0
       },
       "jitter|simplify": {
-        "attempts": 25904,
+        "attempts": 26447,
         "hits": 0
       },
       "simplify|point": {
-        "attempts": 19367,
+        "attempts": 19478,
         "hits": 0
       },
       "point|grow": {
-        "attempts": 19624,
+        "attempts": 19729,
         "hits": 0
       }
     },
     "composites": 4,
     "sigma": 2,
-    "stagnation": 84,
+    "stagnation": 85,
     "acceptMargin": 0.004,
     "budget": {
       "evaluations": 60000,
@@ -2049,6 +2049,16 @@
   ],
   "log": [
     {
+      "gen": 88,
+      "date": "2026-12-03",
+      "accepted": false,
+      "title": "无改进 — 维持 3.117%",
+      "body": [
+        "本轮评估 60,000 个候选，冠军一个都没被推翻。精英档案里有 0 个格子被刷新 — 主干没动，侧枝在长。",
+        "下一轮预算自动上调到 60,000 次评估。搜索不出结果时，先加算力，而不是先放宽验收标准。"
+      ]
+    },
+    {
       "gen": 87,
       "date": "2026-12-01",
       "accepted": false,
@@ -2437,36 +2447,26 @@
         "本轮评估 60,000 个候选，冠军一个都没被推翻。精英档案里有 0 个格子被刷新 — 主干没动，侧枝在长。",
         "下一轮预算自动上调到 60,000 次评估。搜索不出结果时，先加算力，而不是先放宽验收标准。"
       ]
-    },
-    {
-      "gen": 48,
-      "date": "2026-10-23",
-      "accepted": false,
-      "title": "无改进 — 维持 3.117%",
-      "body": [
-        "本轮评估 60,000 个候选，冠军一个都没被推翻。精英档案里有 0 个格子被刷新 — 主干没动，侧枝在长。",
-        "下一轮预算自动上调到 60,000 次评估。搜索不出结果时，先加算力，而不是先放宽验收标准。"
-      ]
     }
   ],
   "stats": {
-    "generations": 87,
-    "totalEvaluations": 4855319,
-    "totalProposed": 7041268,
+    "generations": 88,
+    "totalEvaluations": 4915319,
+    "totalProposed": 7125710,
     "totalAccepted": 3,
-    "totalRejected": 84,
+    "totalRejected": 85,
     "totalVetoed": 1652,
     "llmProposals": 0,
     "llmAccepted": 0
   },
   "lastRun": {
-    "date": "2026-12-01",
-    "generation": 87,
-    "seed": 4279015020,
+    "date": "2026-12-03",
+    "generation": 88,
+    "seed": 557867003,
     "evaluations": 60000,
-    "proposed": 84591,
+    "proposed": 84442,
     "accepted": false,
-    "elapsedMs": 155073,
+    "elapsedMs": 169692,
     "integrity": "ok",
     "vetoed": 0,
     "contenders": 0,
