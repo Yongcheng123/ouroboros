@@ -2481,5 +2481,31 @@
     "elapsedMs": 216978,
     "minted": null,
     "milestones": []
+  },
+  {
+    "gen": 96,
+    "date": "2026-12-11",
+    "seed": 3411960447,
+    "label": "daily",
+    "evaluations": 60000,
+    "proposed": 86976,
+    "accepted": true,
+    "op": "x_addterm_grow",
+    "opLabel": "追加修正项→外包生长",
+    "trainBefore": 3.117,
+    "trainAfter": 3.0684,
+    "valAfter": 3.7371,
+    "testBefore": 4.0983,
+    "testAfter": 4.1839,
+    "vetoed": 0,
+    "contenders": 1,
+    "size": 20,
+    "sigma": 1.8,
+    "budget": 54000,
+    "hitRate": 0.00005,
+    "cellHits": 4,
+    "elapsedMs": 168602,
+    "minted": null,
+    "milestones": []
   }
 ]

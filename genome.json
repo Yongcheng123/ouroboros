@@ -8,42 +8,50 @@
     "repo": "https://github.com/Yongcheng123/ouroboros",
     "site": "https://yongcheng123.github.io/ouroboros/"
   },
-  "generation": 95,
+  "generation": 96,
   "suiteFingerprint": "af6d6118",
   "champion": {
     "expr": [
       "add",
       [
-        "max",
+        "div",
         [
-          "add",
+          "max",
           [
-            "mul",
+            "div",
             [
-              "mul",
+              "min",
               [
-                "min",
+                "max",
                 [
-                  "c",
-                  2.202808
+                  "v",
+                  "g"
                 ],
                 [
-                  "log",
-                  [
-                    "sub",
-                    [
-                      "c",
-                      0
-                    ],
-                    [
-                      "v",
-                      "r"
-                    ]
-                  ]
+                  "c",
+                  0
                 ]
               ],
               [
-                "sqrt",
+                "mul",
+                [
+                  "max",
+                  [
+                    "div",
+                    [
+                      "v",
+                      "i"
+                    ],
+                    [
+                      "v",
+                      "k"
+                    ]
+                  ],
+                  [
+                    "v",
+                    "k"
+                  ]
+                ],
                 [
                   "v",
                   "r"
@@ -51,108 +59,50 @@
               ]
             ],
             [
-              "mul",
-              [
-                "neg",
-                [
-                  "min",
-                  [
-                    "v",
-                    "g"
-                  ],
-                  [
-                    "sq",
-                    [
-                      "max",
-                      [
-                        "v",
-                        "i"
-                      ],
-                      [
-                        "v",
-                        "g"
-                      ]
-                    ]
-                  ]
-                ]
-              ],
-              [
-                "log",
-                [
-                  "v",
-                  "g"
-                ]
-              ]
+              "v",
+              "i"
             ]
           ],
           [
-            "mul",
-            [
-              "c",
-              -0.00172
-            ],
-            [
-              "v",
-              "r"
-            ]
+            "c",
+            0.298693
           ]
         ],
         [
-          "mul",
-          [
-            "log",
-            [
-              "v",
-              "r"
-            ]
-          ],
+          "sq",
           [
             "v",
-            "k"
+            "r"
           ]
         ]
       ],
       [
-        "mul",
-        [
-          "c",
-          0.5
-        ],
-        [
-          "max",
-          [
-            "v",
-            "g"
-          ],
-          [
-            "c",
-            0.5
-          ]
-        ]
+        "c",
+        -1.381221
       ]
     ],
-    "size": 35,
-    "depth": 10,
+    "size": 20,
+    "depth": 9,
     "train": {
-      "excess": 3.117,
+      "excess": 3.0684,
       "perFamily": {
-        "weibull": 3.9801,
+        "weibull": 3.4826,
         "uniform": 2.9418,
-        "triplet": 5.1813,
+        "triplet": 5.4843,
         "bimodal": 0.365
       },
       "perInstance": [
         {
           "id": "weibull-t1",
-          "bins": 209,
+          "bins": 208,
           "lowerBound": 201,
-          "excess": 3.9801
+          "excess": 3.4826
         },
         {
           "id": "weibull-t2",
-          "bins": 209,
+          "bins": 208,
           "lowerBound": 201,
-          "excess": 3.9801
+          "excess": 3.4826
         },
         {
           "id": "uniform-t1",
@@ -168,9 +118,9 @@
         },
         {
           "id": "triplet-t1",
-          "bins": 174,
+          "bins": 175,
           "lowerBound": 165,
-          "excess": 5.4545
+          "excess": 6.0606
         },
         {
           "id": "triplet-t2",
@@ -193,19 +143,19 @@
       ]
     },
     "val": {
-      "excess": 4.0465,
+      "excess": 3.7371,
       "perFamily": {
-        "weibull": 5.0251,
+        "weibull": 4.5226,
         "uniform": 3.5176,
         "triplet": 6.1728,
-        "bimodal": 1.4706
+        "bimodal": 0.7353
       },
       "perInstance": [
         {
           "id": "weibull-g1",
-          "bins": 209,
+          "bins": 208,
           "lowerBound": 199,
-          "excess": 5.0251
+          "excess": 4.5226
         },
         {
           "id": "uniform-g1",
@@ -221,19 +171,19 @@
         },
         {
           "id": "bimodal-g1",
-          "bins": 138,
+          "bins": 137,
           "lowerBound": 136,
-          "excess": 1.4706
+          "excess": 0.7353
         }
       ]
     },
     "test": {
-      "excess": 4.0983,
+      "excess": 4.1839,
       "perFamily": {
-        "weibull": 4.7731,
-        "uniform": 4.1918,
-        "triplet": 5.7249,
-        "bimodal": 1.7033
+        "weibull": 4.6113,
+        "uniform": 4.0276,
+        "triplet": 6.1351,
+        "bimodal": 1.9617
       },
       "perInstance": [
         {
@@ -244,9 +194,9 @@
         },
         {
           "id": "weibull-v2",
-          "bins": 215,
+          "bins": 214,
           "lowerBound": 206,
-          "excess": 4.3689
+          "excess": 3.8835
         },
         {
           "id": "weibull-v3",
@@ -256,9 +206,9 @@
         },
         {
           "id": "uniform-v1",
-          "bins": 213,
+          "bins": 212,
           "lowerBound": 203,
-          "excess": 4.9261
+          "excess": 4.4335
         },
         {
           "id": "uniform-v2",
@@ -280,21 +230,21 @@
         },
         {
           "id": "triplet-v2",
-          "bins": 171,
+          "bins": 172,
           "lowerBound": 162,
-          "excess": 5.5556
+          "excess": 6.1728
         },
         {
           "id": "triplet-v3",
-          "bins": 172,
+          "bins": 173,
           "lowerBound": 163,
-          "excess": 5.5215
+          "excess": 6.135
         },
         {
           "id": "bimodal-v1",
-          "bins": 130,
+          "bins": 131,
           "lowerBound": 129,
-          "excess": 0.7752
+          "excess": 1.5504
         },
         {
           "id": "bimodal-v2",
@@ -310,9 +260,9 @@
         }
       ]
     },
-    "bornGen": 3,
-    "bornOp": "crossover",
-    "bornDate": "2026-09-17",
+    "bornGen": 96,
+    "bornOp": "x_addterm_grow",
+    "bornDate": "2026-12-11",
     "source": "gp"
   },
   "elites": [
@@ -472,6 +422,86 @@
       "lo": 16,
       "hi": 22,
       "expr": [
+        "div",
+        [
+          "div",
+          [
+            "max",
+            [
+              "div",
+              [
+                "min",
+                [
+                  "max",
+                  [
+                    "v",
+                    "g"
+                  ],
+                  [
+                    "c",
+                    0
+                  ]
+                ],
+                [
+                  "mul",
+                  [
+                    "max",
+                    [
+                      "div",
+                      [
+                        "v",
+                        "i"
+                      ],
+                      [
+                        "v",
+                        "k"
+                      ]
+                    ],
+                    [
+                      "v",
+                      "k"
+                    ]
+                  ],
+                  [
+                    "v",
+                    "r"
+                  ]
+                ]
+              ],
+              [
+                "v",
+                "i"
+              ]
+            ],
+            [
+              "c",
+              0.298693
+            ]
+          ],
+          [
+            "sq",
+            [
+              "v",
+              "r"
+            ]
+          ]
+        ],
+        [
+          "v",
+          "i"
+        ]
+      ],
+      "train": 3.0684,
+      "size": 20,
+      "bornGen": 96,
+      "bornOp": "crossover+simplify",
+      "test": 4.1839
+    },
+    {
+      "id": "23-32",
+      "lo": 23,
+      "hi": 32,
+      "expr": [
         "add",
         [
           "div",
@@ -495,8 +525,22 @@
                 [
                   "mul",
                   [
-                    "v",
-                    "k"
+                    "max",
+                    [
+                      "div",
+                      [
+                        "v",
+                        "i"
+                      ],
+                      [
+                        "v",
+                        "k"
+                      ]
+                    ],
+                    [
+                      "v",
+                      "k"
+                    ]
                   ],
                   [
                     "v",
@@ -529,118 +573,131 @@
           "mul",
           [
             "c",
-            -1.247175
+            -0.564429
           ],
           [
             "sub",
             [
-              "inv",
-              [
-                "c",
-                -10.507843
-              ]
+              "c",
+              1.390778
             ],
             [
-              "v",
-              "i"
+              "c",
+              -1.056334
             ]
           ]
         ]
       ],
-      "train": 3.1288,
-      "size": 22,
-      "bornGen": 93,
+      "train": 3.0684,
+      "size": 25,
+      "bornGen": 96,
       "bornOp": "x_addterm_grow",
-      "test": 4.1215
+      "test": 4.1839
     },
     {
-      "id": "23-32",
-      "lo": 23,
-      "hi": 32,
+      "id": "33-48",
+      "lo": 33,
+      "hi": 48,
       "expr": [
         "add",
         [
-          "max",
+          "div",
           [
-            "add",
+            "max",
             [
-              "mul",
+              "div",
               [
-                "mul",
+                "min",
                 [
-                  "log",
-                  [
-                    "v",
-                    "r"
-                  ]
-                ],
-                [
-                  "sqrt",
-                  [
-                    "v",
-                    "r"
-                  ]
-                ]
-              ],
-              [
-                "mul",
-                [
-                  "neg",
+                  "max",
                   [
                     "min",
                     [
-                      "v",
-                      "g"
+                      "max",
+                      [
+                        "v",
+                        "g"
+                      ],
+                      [
+                        "c",
+                        0
+                      ]
                     ],
                     [
-                      "sq",
+                      "mul",
                       [
                         "max",
                         [
-                          "v",
-                          "i"
+                          "div",
+                          [
+                            "v",
+                            "i"
+                          ],
+                          [
+                            "v",
+                            "k"
+                          ]
                         ],
                         [
                           "v",
-                          "g"
+                          "k"
                         ]
+                      ],
+                      [
+                        "v",
+                        "r"
                       ]
                     ]
+                  ],
+                  [
+                    "c",
+                    0
                   ]
                 ],
                 [
-                  "log",
+                  "mul",
+                  [
+                    "max",
+                    [
+                      "div",
+                      [
+                        "v",
+                        "i"
+                      ],
+                      [
+                        "v",
+                        "k"
+                      ]
+                    ],
+                    [
+                      "v",
+                      "k"
+                    ]
+                  ],
                   [
                     "v",
-                    "g"
+                    "r"
                   ]
                 ]
-              ]
-            ],
-            [
-              "mul",
-              [
-                "c",
-                -0.00172
               ],
               [
                 "v",
-                "r"
+                "i"
+              ]
+            ],
+            [
+              "inv",
+              [
+                "c",
+                3.347919
               ]
             ]
           ],
           [
-            "mul",
-            [
-              "log",
-              [
-                "v",
-                "r"
-              ]
-            ],
+            "sq",
             [
               "v",
-              "k"
+              "r"
             ]
           ]
         ],
@@ -648,31 +705,31 @@
           "mul",
           [
             "c",
-            0.5
+            -0.564429
           ],
           [
-            "max",
+            "sub",
             [
-              "v",
-              "g"
+              "c",
+              1.390778
             ],
             [
               "c",
-              0.5
+              -1.056334
             ]
           ]
         ]
       ],
-      "train": 3.117,
-      "size": 31,
-      "bornGen": 4,
-      "bornOp": "subtree",
-      "test": 4.0983
+      "train": 3.0684,
+      "size": 35,
+      "bornGen": 96,
+      "bornOp": "crossover",
+      "test": 4.1839
     },
     {
-      "id": "33-48",
-      "lo": 33,
-      "hi": 48,
+      "id": "49-64",
+      "lo": 49,
+      "hi": 64,
       "expr": [
         "add",
         [
@@ -741,22 +798,8 @@
                 [
                   "log",
                   [
-                    "max",
-                    [
-                      "add",
-                      [
-                        "v",
-                        "i"
-                      ],
-                      [
-                        "v",
-                        "r"
-                      ]
-                    ],
-                    [
-                      "v",
-                      "r"
-                    ]
+                    "v",
+                    "g"
                   ]
                 ]
               ]
@@ -768,25 +811,8 @@
                 -0.00172
               ],
               [
-                "mul",
-                [
-                  "log",
-                  [
-                    "v",
-                    "r"
-                  ]
-                ],
-                [
-                  "min",
-                  [
-                    "v",
-                    "g"
-                  ],
-                  [
-                    "c",
-                    0.038189
-                  ]
-                ]
+                "v",
+                "r"
               ]
             ]
           ],
@@ -806,211 +832,81 @@
           ]
         ],
         [
-          "mul",
+          "div",
           [
-            "c",
-            0.5
-          ],
-          [
-            "max",
-            [
-              "v",
-              "g"
-            ],
-            [
-              "c",
-              0.5
-            ]
-          ]
-        ]
-      ],
-      "train": 3.1152,
-      "size": 44,
-      "bornGen": 51,
-      "bornOp": "x_subtree_crossover",
-      "test": 4.004
-    },
-    {
-      "id": "49-64",
-      "lo": 49,
-      "hi": 64,
-      "expr": [
-        "add",
-        [
-          "max",
-          [
-            "c",
-            -0.427185
-          ],
-          [
-            "add",
+            "div",
             [
               "max",
               [
-                "add",
+                "div",
                 [
-                  "mul",
+                  "min",
                   [
-                    "mul",
+                    "max",
                     [
-                      "min",
-                      [
-                        "c",
-                        2.202808
-                      ],
-                      [
-                        "log",
-                        [
-                          "sub",
-                          [
-                            "c",
-                            0
-                          ],
-                          [
-                            "v",
-                            "r"
-                          ]
-                        ]
-                      ]
+                      "v",
+                      "g"
                     ],
                     [
-                      "sqrt",
-                      [
-                        "v",
-                        "r"
-                      ]
+                      "c",
+                      0
                     ]
                   ],
                   [
                     "mul",
                     [
-                      "neg",
+                      "max",
                       [
-                        "min",
+                        "div",
                         [
                           "v",
-                          "g"
-                        ],
-                        [
-                          "sq",
-                          [
-                            "max",
-                            [
-                              "v",
-                              "i"
-                            ],
-                            [
-                              "v",
-                              "g"
-                            ]
-                          ]
-                        ]
-                      ]
-                    ],
-                    [
-                      "log",
-                      [
-                        "max",
-                        [
-                          "add",
-                          [
-                            "v",
-                            "i"
-                          ],
-                          [
-                            "v",
-                            "r"
-                          ]
+                          "i"
                         ],
                         [
                           "v",
-                          "r"
+                          "k"
                         ]
-                      ]
-                    ]
-                  ]
-                ],
-                [
-                  "mul",
-                  [
-                    "c",
-                    -0.00172
-                  ],
-                  [
-                    "mul",
-                    [
-                      "log",
-                      [
-                        "v",
-                        "r"
-                      ]
-                    ],
-                    [
-                      "min",
-                      [
-                        "v",
-                        "g"
                       ],
                       [
-                        "c",
-                        0.038189
+                        "v",
+                        "k"
                       ]
+                    ],
+                    [
+                      "v",
+                      "r"
                     ]
-                  ]
-                ]
-              ],
-              [
-                "mul",
-                [
-                  "log",
-                  [
-                    "v",
-                    "r"
                   ]
                 ],
                 [
                   "v",
-                  "k"
+                  "i"
                 ]
+              ],
+              [
+                "c",
+                0.298693
               ]
             ],
             [
-              "mul",
+              "sq",
               [
-                "c",
-                0.5
-              ],
-              [
-                "max",
-                [
-                  "v",
-                  "g"
-                ],
-                [
-                  "c",
-                  0.5
-                ]
+                "v",
+                "r"
               ]
             ]
-          ]
-        ],
-        [
-          "mul",
-          [
-            "c",
-            0.559531
           ],
           [
-            "c",
-            0.871637
+            "v",
+            "i"
           ]
         ]
       ],
-      "train": 3.1152,
+      "train": 3.0684,
       "size": 50,
-      "bornGen": 51,
-      "bornOp": "grow+addterm",
-      "test": 4.004
+      "bornGen": 96,
+      "bornOp": "crossover",
+      "test": 4.1839
     }
   ],
   "search": {
@@ -1020,8 +916,8 @@
         "kind": "base",
         "born": 0,
         "q": 0.000002,
-        "weight": 0.031338,
-        "attempts": 517498,
+        "weight": 0.031136,
+        "attempts": 520286,
         "hits": 6,
         "bestGain": 0
       },
@@ -1029,9 +925,9 @@
         "id": "subtree",
         "kind": "base",
         "born": 0,
-        "q": 0.000025,
-        "weight": 0.046719,
-        "attempts": 690025,
+        "q": 0.000021,
+        "weight": 0.041925,
+        "attempts": 694037,
         "hits": 13,
         "bestGain": 0.522
       },
@@ -1040,8 +936,8 @@
         "kind": "base",
         "born": 0,
         "q": 0.000002,
-        "weight": 0.031338,
-        "attempts": 848308,
+        "weight": 0.031136,
+        "attempts": 851018,
         "hits": 16,
         "bestGain": 0
       },
@@ -1050,8 +946,8 @@
         "kind": "base",
         "born": 0,
         "q": 0.000002,
-        "weight": 0.031338,
-        "attempts": 514118,
+        "weight": 0.031136,
+        "attempts": 516825,
         "hits": 12,
         "bestGain": 0
       },
@@ -1059,9 +955,9 @@
         "id": "jitter",
         "kind": "base",
         "born": 0,
-        "q": 0.000133,
-        "weight": 0.118945,
-        "attempts": 755333,
+        "q": 0.000109,
+        "weight": 0.091899,
+        "attempts": 765659,
         "hits": 18,
         "bestGain": 0
       },
@@ -1069,19 +965,19 @@
         "id": "crossover",
         "kind": "base",
         "born": 0,
-        "q": 0.000484,
-        "weight": 0.353678,
-        "attempts": 572444,
-        "hits": 17,
+        "q": 0.000609,
+        "weight": 0.375839,
+        "attempts": 603037,
+        "hits": 20,
         "bestGain": 0.0622
       },
       {
         "id": "addterm",
         "kind": "base",
         "born": 0,
-        "q": 0.000026,
-        "weight": 0.047388,
-        "attempts": 677192,
+        "q": 0.000021,
+        "weight": 0.041925,
+        "attempts": 681441,
         "hits": 27,
         "bestGain": 0
       },
@@ -1090,8 +986,8 @@
         "kind": "base",
         "born": 0,
         "q": 0.000002,
-        "weight": 0.031338,
-        "attempts": 518490,
+        "weight": 0.031136,
+        "attempts": 521187,
         "hits": 8,
         "bestGain": 0
       },
@@ -1104,8 +1000,8 @@
         ],
         "born": 2,
         "q": 0.000002,
-        "weight": 0.031338,
-        "attempts": 836331,
+        "weight": 0.031136,
+        "attempts": 839031,
         "hits": 1,
         "bestGain": 0
       },
@@ -1117,9 +1013,9 @@
           "simplify"
         ],
         "born": 3,
-        "q": 0.000034,
-        "weight": 0.052738,
-        "attempts": 725828,
+        "q": 0.000028,
+        "weight": 0.045901,
+        "attempts": 730399,
         "hits": 1,
         "bestGain": 0
       },
@@ -1131,11 +1027,11 @@
           "grow"
         ],
         "born": 4,
-        "q": 0.000243,
-        "weight": 0.192508,
-        "attempts": 575898,
-        "hits": 2,
-        "bestGain": 0
+        "q": 0.000327,
+        "weight": 0.215697,
+        "attempts": 592798,
+        "hits": 3,
+        "bestGain": 0.0486
       },
       {
         "id": "x_crossover_addterm",
@@ -1146,244 +1042,244 @@
         ],
         "born": 5,
         "q": 0.000002,
-        "weight": 0.031338,
-        "attempts": 492189,
+        "weight": 0.031136,
+        "attempts": 494912,
         "hits": 1,
         "bestGain": 0
       }
     ],
     "pairs": {
       "prune|jitter": {
-        "attempts": 20255,
+        "attempts": 20355,
         "hits": 0
       },
       "grow|subtree": {
-        "attempts": 34228,
+        "attempts": 34346,
         "hits": 0
       },
       "crossover|point": {
-        "attempts": 22341,
+        "attempts": 23584,
         "hits": 0
       },
       "subtree|crossover": {
-        "attempts": 27378,
+        "attempts": 27529,
         "hits": 1
       },
       "grow|simplify": {
-        "attempts": 33768,
+        "attempts": 33885,
         "hits": 0
       },
       "addterm|simplify": {
-        "attempts": 26807,
+        "attempts": 26978,
         "hits": 0
       },
       "grow|prune": {
-        "attempts": 33521,
+        "attempts": 33629,
         "hits": 0
       },
       "prune|point": {
-        "attempts": 20414,
+        "attempts": 20518,
         "hits": 0
       },
       "grow|point": {
-        "attempts": 33588,
+        "attempts": 33684,
         "hits": 0
       },
       "subtree|addterm": {
-        "attempts": 27450,
+        "attempts": 27625,
         "hits": 0
       },
       "crossover|jitter": {
-        "attempts": 22836,
+        "attempts": 24048,
         "hits": 0
       },
       "crossover|subtree": {
-        "attempts": 23017,
+        "attempts": 24233,
         "hits": 0
       },
       "jitter|addterm": {
-        "attempts": 30006,
+        "attempts": 30407,
         "hits": 0
       },
       "point|jitter": {
-        "attempts": 20610,
+        "attempts": 20741,
         "hits": 0
       },
       "prune|simplify": {
-        "attempts": 20321,
+        "attempts": 20429,
         "hits": 1
       },
       "addterm|grow": {
-        "attempts": 26512,
+        "attempts": 26683,
         "hits": 1
       },
       "prune|crossover": {
-        "attempts": 20452,
+        "attempts": 20562,
         "hits": 0
       },
       "addterm|prune": {
-        "attempts": 27183,
+        "attempts": 27364,
         "hits": 0
       },
       "point|prune": {
-        "attempts": 20230,
+        "attempts": 20344,
         "hits": 0
       },
       "prune|grow": {
-        "attempts": 20564,
+        "attempts": 20691,
         "hits": 0
       },
       "subtree|jitter": {
-        "attempts": 27670,
+        "attempts": 27844,
         "hits": 0
       },
       "crossover|addterm": {
-        "attempts": 22590,
+        "attempts": 23849,
         "hits": 1
       },
       "point|subtree": {
-        "attempts": 20371,
+        "attempts": 20485,
         "hits": 0
       },
       "addterm|crossover": {
-        "attempts": 26672,
+        "attempts": 26853,
         "hits": 0
       },
       "simplify|addterm": {
-        "attempts": 20454,
+        "attempts": 20565,
         "hits": 2
       },
       "subtree|prune": {
-        "attempts": 27518,
+        "attempts": 27679,
         "hits": 0
       },
       "jitter|point": {
-        "attempts": 30158,
+        "attempts": 30549,
         "hits": 1
       },
       "point|crossover": {
-        "attempts": 20511,
+        "attempts": 20632,
         "hits": 0
       },
       "simplify|crossover": {
-        "attempts": 20501,
+        "attempts": 20625,
         "hits": 1
       },
       "prune|addterm": {
-        "attempts": 20468,
+        "attempts": 20577,
         "hits": 0
       },
       "jitter|subtree": {
-        "attempts": 30301,
+        "attempts": 30668,
         "hits": 0
       },
       "addterm|point": {
-        "attempts": 27068,
+        "attempts": 27236,
         "hits": 1
       },
       "jitter|grow": {
-        "attempts": 29789,
+        "attempts": 30202,
         "hits": 0
       },
       "jitter|prune": {
-        "attempts": 30237,
+        "attempts": 30653,
         "hits": 0
       },
       "grow|jitter": {
-        "attempts": 33750,
+        "attempts": 33870,
         "hits": 0
       },
       "simplify|grow": {
-        "attempts": 20627,
+        "attempts": 20744,
         "hits": 0
       },
       "subtree|simplify": {
-        "attempts": 27543,
+        "attempts": 27711,
         "hits": 0
       },
       "addterm|subtree": {
-        "attempts": 26743,
+        "attempts": 26913,
         "hits": 1
       },
       "point|addterm": {
-        "attempts": 20553,
+        "attempts": 20669,
         "hits": 0
       },
       "crossover|grow": {
-        "attempts": 22530,
+        "attempts": 23771,
         "hits": 0
       },
       "point|simplify": {
-        "attempts": 20565,
+        "attempts": 20674,
         "hits": 0
       },
       "subtree|grow": {
-        "attempts": 27381,
+        "attempts": 27519,
         "hits": 0
       },
       "jitter|crossover": {
-        "attempts": 30032,
+        "attempts": 30451,
         "hits": 0
       },
       "simplify|prune": {
-        "attempts": 20389,
+        "attempts": 20485,
         "hits": 1
       },
       "prune|subtree": {
-        "attempts": 20187,
+        "attempts": 20299,
         "hits": 0
       },
       "crossover|simplify": {
-        "attempts": 22835,
-        "hits": 1
+        "attempts": 24079,
+        "hits": 2
       },
       "simplify|jitter": {
-        "attempts": 20508,
+        "attempts": 20622,
         "hits": 1
       },
       "addterm|jitter": {
-        "attempts": 26468,
+        "attempts": 26634,
         "hits": 0
       },
       "grow|addterm": {
-        "attempts": 33588,
+        "attempts": 33681,
         "hits": 1
       },
       "grow|crossover": {
-        "attempts": 33866,
+        "attempts": 33990,
         "hits": 0
       },
       "crossover|prune": {
-        "attempts": 22400,
+        "attempts": 23621,
         "hits": 0
       },
       "simplify|subtree": {
-        "attempts": 20401,
+        "attempts": 20506,
         "hits": 0
       },
       "subtree|point": {
-        "attempts": 27627,
+        "attempts": 27802,
         "hits": 0
       },
       "jitter|simplify": {
-        "attempts": 30012,
+        "attempts": 30429,
         "hits": 0
       },
       "simplify|point": {
-        "attempts": 20276,
+        "attempts": 20381,
         "hits": 0
       },
       "point|grow": {
-        "attempts": 20510,
+        "attempts": 20612,
         "hits": 0
       }
     },
     "composites": 4,
-    "sigma": 2,
-    "stagnation": 92,
+    "sigma": 1.8,
+    "stagnation": 0,
     "acceptMargin": 0.004,
     "budget": {
-      "evaluations": 60000,
+      "evaluations": 54000,
       "min": 6000,
       "max": 60000
     },
@@ -2049,6 +1945,18 @@
   ],
   "log": [
     {
+      "gen": 96,
+      "date": "2026-12-11",
+      "accepted": true,
+      "title": "接受 — 训练集 3.068%",
+      "body": [
+        "本轮评估 60,000 个候选，接受 1 个。训练集超额率 3.117% → 3.068%（−0.049 pp），由「追加修正项→外包生长」产出，表达式 20 个节点。",
+        "但留出集反而上升 +0.086 pp — 泛化间隙在扩大。记录在案，不回滚：留出集一旦参与决定就不再是留出集，掩盖它才是作弊。",
+        "找到东西之后收紧搜索：退火步长 σ 2.000 → 1.800，在新冠军附近精修。",
+        "这一步是在重加热状态下找到的：卡了 92 晚之后，靠放大步长和随机重启走出来。"
+      ]
+    },
+    {
       "gen": 95,
       "date": "2026-12-10",
       "accepted": false,
@@ -2437,43 +2345,33 @@
         "本轮评估 60,000 个候选，冠军一个都没被推翻。精英档案里有 0 个格子被刷新 — 主干没动，侧枝在长。",
         "下一轮预算自动上调到 60,000 次评估。搜索不出结果时，先加算力，而不是先放宽验收标准。"
       ]
-    },
-    {
-      "gen": 56,
-      "date": "2026-10-31",
-      "accepted": false,
-      "title": "无改进 — 维持 3.117%",
-      "body": [
-        "本轮评估 60,000 个候选，冠军一个都没被推翻。精英档案里有 0 个格子被刷新 — 主干没动，侧枝在长。",
-        "下一轮预算自动上调到 60,000 次评估。搜索不出结果时，先加算力，而不是先放宽验收标准。"
-      ]
     }
   ],
   "stats": {
-    "generations": 95,
-    "totalEvaluations": 5335319,
-    "totalProposed": 7723654,
-    "totalAccepted": 3,
+    "generations": 96,
+    "totalEvaluations": 5395319,
+    "totalProposed": 7810630,
+    "totalAccepted": 4,
     "totalRejected": 92,
     "totalVetoed": 1652,
     "llmProposals": 0,
     "llmAccepted": 0
   },
   "lastRun": {
-    "date": "2026-12-10",
-    "generation": 95,
-    "seed": 293743413,
+    "date": "2026-12-11",
+    "generation": 96,
+    "seed": 3411960447,
     "evaluations": 60000,
-    "proposed": 87897,
-    "accepted": false,
-    "elapsedMs": 216978,
+    "proposed": 86976,
+    "accepted": true,
+    "elapsedMs": 168602,
     "integrity": "ok",
     "vetoed": 0,
-    "contenders": 0,
-    "hitRate": 0,
-    "cellHits": 0,
-    "sigma": 2,
-    "budget": 60000,
+    "contenders": 1,
+    "hitRate": 0.00005,
+    "cellHits": 4,
+    "sigma": 1.8,
+    "budget": 54000,
     "source": "gp",
     "label": "daily",
     "llm": {
