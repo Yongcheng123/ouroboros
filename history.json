@@ -3003,5 +3003,31 @@
     "elapsedMs": 149200,
     "minted": null,
     "milestones": []
+  },
+  {
+    "gen": 116,
+    "date": "2026-12-31",
+    "seed": 2859788534,
+    "label": "daily",
+    "evaluations": 60000,
+    "proposed": 80943,
+    "accepted": false,
+    "op": null,
+    "opLabel": null,
+    "trainBefore": 3.0684,
+    "trainAfter": 3.0684,
+    "valAfter": 3.7371,
+    "testBefore": 4.1839,
+    "testAfter": 4.1839,
+    "vetoed": 0,
+    "contenders": 0,
+    "size": 20,
+    "sigma": 2,
+    "budget": 60000,
+    "hitRate": 0,
+    "cellHits": 0,
+    "elapsedMs": 209612,
+    "minted": null,
+    "milestones": []
   }
 ]
